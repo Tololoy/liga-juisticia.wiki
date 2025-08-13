@@ -1,6 +1,7 @@
-# Header
+# Home
 
-## Body
+[Home](Home)
+[Contact](Contact)
 
 
 #### Footer
